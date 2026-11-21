@@ -31,6 +31,7 @@
 <h3 align="center">🔗 Links 🔗</h3>
 <div align="center">
   <a href="mailto:chanho052622@gmail.com"><img src="https://img.shields.io/badge/Gmail-d14836?style=flat-square&logo=Gmail&logoColor=white"></a>&nbsp;
+  <a href="mailto:chanho0526@naver.com"><img src="https://img.shields.io/badge/NAVER-03C75A?style=flat-square&logo=Naver&logoColor=white"></a>&nbsp;
   <a href="https://chanho99.github.io"><img src="https://img.shields.io/badge/GitHub.io-%23222222?style=flat-square&logo=GitHub-Pages&logoColor=white"></a>
 </div>
 <br>
