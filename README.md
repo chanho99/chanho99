@@ -3,7 +3,7 @@
 
 <h3 align="center">🛠️ Tech Stack 🛠</h3>
 <div align="center">
-  <img alt="Static Badge" src="https://img.shields.io/badge/JavaScript-%23F7DF1E?style=flat-square&logo=javascript&logoColor="white">
+  <img alt="Static Badge" src="https://img.shields.io/badge/JavaScript-%23F7DF1E?style=flat-square&logo=javascript&logoColor=white">
   <img alt="Static Badge" src="https://img.shields.io/badge/HTML5-%23E34F26?style=flat-square&logo=html5&logoColor=white">
   <img alt="Static Badge" src="https://img.shields.io/badge/CSS-%23663399?style=flat-square&logo=css&logoColor=white">
   <img alt="Static Badge" src="https://img.shields.io/badge/React-%2361DAFB?style=flat-square&logo=react&logoColor=white">
