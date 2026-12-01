@@ -47,5 +47,5 @@
   </a>
   <br><br>
   
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=chanho99&layout=compact&theme=react&updatecache=20250707">
+  <img src="https://github-readme-stats-937fyfr1v-ddano.vercel.app/api/top-langs/?username=chanho99&layout=compact&theme=react">
 </div>
