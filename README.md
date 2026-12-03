@@ -14,14 +14,14 @@
   <img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-%233178C6?style=flat-square&logo=TypeScript&logoColor=white">
   <img alt="Python" src="https://img.shields.io/badge/Python-%233776AB?style=flat-square&logo=python&logoColor=white">
   
-  <h4>🖥️ Frontend</h4>
+  <h4>🎨 Frontend</h4>
   <img alt="HTML5" src="https://img.shields.io/badge/HTML5-%23E34F26?style=flat-square&logo=html5&logoColor=white">
   <img alt="CSS" src="https://img.shields.io/badge/CSS-%23663399?style=flat-square&logo=css&logoColor=white">
   <img alt="Tailwind CSS" src="https://img.shields.io/badge/Tailwind CSS-%2306B6D4?style=flat-square&logo=Tailwind-CSS&logoColor=white">
   <img alt="React" src="https://img.shields.io/badge/React-%2361DAFB?style=flat-square&logo=react&logoColor=white">
   <img alt="Electron" src="https://img.shields.io/badge/Electron-%2347848F?style=flat-square&logo=Electron&logoColor=white">
   
-  <h4>🗄️ Backend</h4>
+  <h4>⚙️ Backend</h4>
   <img alt="Django" src="https://img.shields.io/badge/Django-%23092E20?style=flat-square&logo=Django&logoColor=white">
   <img alt="Flask" src="https://img.shields.io/badge/Flask-%233BABC3?style=flat-square&logo=Flask&logoColor=white">
   
