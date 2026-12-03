@@ -41,11 +41,6 @@
 <br><br>
 
 <h3 align="center">✨ Stats ✨</h3>
-<div align="center">
-  <a href="https://solved.ac/chanho0526">
-    <img src="http://mazassumnida.wtf/api/v2/generate_badge?boj=chanho0526">
-  </a>
-  <br><br>
-  
+<div align="center">  
   <img alt="Top Languages" src="https://github-readme-stats-iota-gray-22.vercel.app/api/top-langs/?username=chanho99&layout=compact&theme=react&hide=jupyter%20notebook">
 </div>
