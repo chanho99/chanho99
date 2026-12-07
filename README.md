@@ -42,5 +42,5 @@
 
 <h3 align="center">✨ Stats ✨</h3>
 <div align="center">  
-  <img alt="Top Languages" src="https://github-readme-stats-iota-gray-22.vercel.app/api/top-langs/?username=chanho99&layout=compact&theme=react&hide=jupyter%20notebook">
+  <img alt="Top Languages" src="https://github-readme-stats-iota-gray-22.vercel.app/api/top-langs/?username=chanho99&layout=compact&theme=react&hide=jupyter%20notebook&exclude_repo=seoulbike-service">
 </div>
