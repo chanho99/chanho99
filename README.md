@@ -30,7 +30,6 @@
   <img alt="GitHub" src="https://img.shields.io/badge/GitHub-%23181717?style=flat-square&logo=GitHub&logoColor=white">
   <img alt="Vite" src="https://img.shields.io/badge/Vite-%239135FF?style=flat-square&logo=Vite&logoColor=white">
   <img alt="VSCode" src="https://img.shields.io/badge/VSCode-007ACC.svg?style=flat-square&logo=visual-studio-code&logoColor=white">
-  <img alt="Notion" src="https://img.shields.io/badge/Notion-%23000000?style=flat-square&logo=Notion&logoColor=white">
 </div>
 <br><br>
 
