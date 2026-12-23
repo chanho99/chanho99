@@ -29,7 +29,6 @@
   <img alt="Git" src="https://img.shields.io/badge/Git-%23F03C2E?style=flat-square&logo=Git&logoColor=white">
   <img alt="GitHub" src="https://img.shields.io/badge/GitHub-%23181717?style=flat-square&logo=GitHub&logoColor=white">
   <img alt="Vite" src="https://img.shields.io/badge/Vite-%239135FF?style=flat-square&logo=Vite&logoColor=white">
-  <img alt="VSCode" src="https://img.shields.io/badge/VSCode-007ACC.svg?style=flat-square&logo=visual-studio-code&logoColor=white">
 </div>
 <br><br>
 
